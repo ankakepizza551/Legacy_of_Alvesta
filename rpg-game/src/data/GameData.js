@@ -184,13 +184,14 @@ export const MAP_DATA = [
 
 // NPC配置データ
 export const NPC_DATA = [
-  { id: 'elder',       x: 3, y: 3, sprite: 'npc_elder',   dialogue: 'elder',       name: '村長' },
-  { id: 'innkeeper',   x: 3, y: 2, sprite: 'npc_inn',     dialogue: 'innkeeper',   name: '宿屋の主人', isInn: true },
-  { id: 'blacksmith',  x: 4, y: 4, sprite: 'npc_smith',   dialogue: 'blacksmith',  name: '武具屋の親父' },
-  { id: 'townPerson1', x: 8, y: 7, sprite: 'npc_person',  dialogue: 'townPerson1', name: '村人A' },
+  { id: 'elder',       x: 3, y: 3, sprite: 'npc_elder',   dialogue: 'oldan',       name: 'オルダン長老' },
+  { id: 'innkeeper',   x: 3, y: 2, sprite: 'npc_inn',     dialogue: 'innkeeper',   name: 'ヘンリック', isInn: true },
+  { id: 'blacksmith',  x: 4, y: 4, sprite: 'npc_smith',   dialogue: 'blacksmith',  name: 'マルク' },
+  { id: 'lina',        x: 7, y: 6, sprite: 'npc_person',  dialogue: 'lina',        name: 'リナ' },
+  { id: 'townPerson1', x: 8, y: 9, sprite: 'npc_person',  dialogue: 'townPerson1', name: '村人A' },
   { id: 'townPerson2', x: 13,y: 6, sprite: 'npc_person',  dialogue: 'townPerson2', name: '村人B' },
-  { id: 'townPerson3', x: 9, y: 11,sprite: 'npc_person',  dialogue: 'townPerson3', name: '村人C' },
-  { id: 'guardPost',   x: 16,y: 11,sprite: 'npc_guard',   dialogue: 'guardPost',   name: '衛兵' },
+  { id: 'townPerson3', x: 9, y: 12,sprite: 'npc_person',  dialogue: 'townPerson3', name: '村人C' },
+  { id: 'guardPost',   x: 16,y: 12,sprite: 'npc_guard',   dialogue: 'guardPost',   name: 'カルロ衛兵' },
 ];
 
 // エンカウントゾーン（タイル種別 → エリア名）

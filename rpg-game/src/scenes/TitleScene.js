@@ -145,7 +145,7 @@ export class TitleScene extends Phaser.Scene {
     const state = getInitialState();
     this.cameras.main.fadeOut(500, 0, 0, 0);
     this.cameras.main.once('camerafadeoutcomplete', () => {
-      this.scene.start('WorldScene', state);
+      this.scene.start('PrologueScene', state);
     });
   }
 

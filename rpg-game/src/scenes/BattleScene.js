@@ -14,15 +14,17 @@ export class BattleScene extends Phaser.Scene {
   }
 
   init(data) {
-    this.player   = { ...data.player };
-    this.skills   = data.skills || [];
-    this.monster  = { ...data.monster };
-    this.area     = data.area;
-    this.state    = STATE.ANIMATING;
-    this.menuIdx  = 0;
-    this.subMenuIdx = 0;
-    this.subMenu  = null; // 'skill' or 'item'
-    this.guardActive = false;
+    this.player         = { ...data.player };
+    this.skills         = data.skills || [];
+    this.flags          = data.flags  || {};
+    this.monster        = { ...data.monster };
+    this.area           = data.area;
+    this.bossClearEvent = data.bossClearEvent || null;
+    this.state          = STATE.ANIMATING;
+    this.menuIdx        = 0;
+    this.subMenuIdx     = 0;
+    this.subMenu        = null;
+    this.guardActive    = false;
     this.originalPlayerDef = this.player.defense;
   }
 
@@ -422,7 +424,7 @@ export class BattleScene extends Phaser.Scene {
       this.cameras.main.fadeOut(500, 0, 0, 0);
       this.cameras.main.once('camerafadeoutcomplete', () => {
         this.scene.stop();
-        this.scene.wake('WorldScene', { player: this.player, skills: this.skills });
+        this.scene.wake('WorldScene', { player: this.player, skills: this.skills, flags: this.flags });
       });
     } else {
       this.log('逃げられなかった！');
@@ -567,7 +569,9 @@ export class BattleScene extends Phaser.Scene {
         this.scene.wake('WorldScene', {
           player: this.player,
           skills: this.skills,
+          flags:  this.flags,
           levelUp: leveledUpTo,
+          bossClearEvent: this.bossClearEvent,
         });
       });
     });

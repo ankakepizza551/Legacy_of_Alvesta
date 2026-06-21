@@ -1,5 +1,4 @@
 import Phaser from 'phaser';
-import { NPC_DIALOGUES } from '../data/GameData.js';
 
 export class DialogScene extends Phaser.Scene {
   constructor() {
@@ -16,7 +15,8 @@ export class DialogScene extends Phaser.Scene {
     this.npcName   = data.npcName || 'NPC';
     this.isInn     = data.isInn || false;
     this.player    = data.player;
-    this.lines     = NPC_DIALOGUES[data.dialogue] || ['...'];
+    // lines が直接渡されることを優先、なければ空
+    this.lines     = data.lines || ['...'];
     this.lineIndex = 0;
   }
 
