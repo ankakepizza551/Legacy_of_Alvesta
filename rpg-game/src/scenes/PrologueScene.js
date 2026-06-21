@@ -38,9 +38,9 @@ export class PrologueScene extends Phaser.Scene {
     }
 
     // 章タイトル表示
-    const chapterTitle = this.add.text(width / 2, height * 0.3, '～ プロローグ ～', {
-      fontSize: '22px', color: '#aaccff',
-      stroke: '#000033', strokeThickness: 5,
+    const chapterTitle =     this.add.text(width / 2, height * 0.3, '— PROLOGUE —', {
+      fontSize: '22px', color: '#44ffff',
+      stroke: '#001122', strokeThickness: 5,
     }).setOrigin(0.5).setAlpha(0);
 
     this.tweens.add({

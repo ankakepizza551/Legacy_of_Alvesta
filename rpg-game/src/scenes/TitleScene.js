@@ -14,7 +14,7 @@ export class TitleScene extends Phaser.Scene {
 
     // 背景グラデーション
     const bg = this.add.graphics();
-    bg.fillGradientStyle(0x000022, 0x000022, 0x000044, 0x000044, 1);
+    bg.fillGradientStyle(0x000000, 0x000000, 0x001122, 0x001122, 1);
     bg.fillRect(0, 0, width, height);
 
     // 星を散りばめる
@@ -33,12 +33,12 @@ export class TitleScene extends Phaser.Scene {
     }
 
     // タイトルロゴ
-    const titleText = this.add.text(width / 2, height * 0.25, '勇者の伝説', {
-      fontSize: '52px',
-      color: '#ffd700',
-      stroke: '#8b4500',
+    const titleText = this.add.text(width / 2, height * 0.25, 'RELIC HUNTERS', {
+      fontSize: '48px',
+      color: '#44ffff',
+      stroke: '#003344',
       strokeThickness: 8,
-      shadow: { offsetX: 4, offsetY: 4, color: '#000', blur: 8, fill: true },
+      shadow: { offsetX: 4, offsetY: 4, color: '#004488', blur: 12, fill: true },
     }).setOrigin(0.5);
 
     this.tweens.add({
@@ -52,10 +52,10 @@ export class TitleScene extends Phaser.Scene {
     });
 
     // サブタイトル
-    this.add.text(width / 2, height * 0.42, '〜 魔王討伐の旅 〜', {
-      fontSize: '20px',
-      color: '#aaddff',
-      stroke: '#000022',
+    this.add.text(width / 2, height * 0.42, '〜 廃墟に眠る機械文明の秘密 〜', {
+      fontSize: '18px',
+      color: '#88bbcc',
+      stroke: '#001122',
       strokeThickness: 4,
     }).setOrigin(0.5);
 
@@ -80,7 +80,7 @@ export class TitleScene extends Phaser.Scene {
     // カーソル
     this.cursor = this.add.text(0, 0, '▶', {
       fontSize: '22px',
-      color: '#ffd700',
+      color: '#44ffff',
     });
 
     this.updateCursor();

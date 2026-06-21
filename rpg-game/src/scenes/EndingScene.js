@@ -119,11 +119,11 @@ export class EndingScene extends Phaser.Scene {
     });
 
     const credit = this.add.text(width / 2, height * 0.35, [
-      '勇者の伝説',
-      '～ エルヴェスタの章 ～',
+      'RELIC HUNTERS',
+      '〜 ガリアント連邦・Ωエンジン阻止作戦 〜',
       '',
-      'ゲームクリア！',
-      `${this.playerName}の伝説は永遠に語り継がれるだろう。`,
+      'GAME CLEAR',
+      `${this.playerName}の功績は永遠に語り継がれるだろう。`,
       '',
       'プレイありがとうございました！',
     ].join('\n'), {
